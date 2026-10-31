@@ -5,7 +5,7 @@ import mermaid from 'mermaid';
 
 // Initialize mermaid with some nice default styling
 mermaid.initialize({
-    startOnLoad: true,
+    startOnLoad: false,
     theme: 'base',
     themeVariables: {
         primaryColor: '#e32c22', // ruby-red
@@ -30,7 +30,6 @@ const Mermaid = ({ chart }) => {
 
     useEffect(() => {
         if (ref.current && chart) {
-            mermaid.contentLoaded();
             // We use a unique ID for each chart to avoid collisions
             const id = 'mermaid-' + Math.random().toString(36).substr(2, 9);
             const renderChart = async () => {
