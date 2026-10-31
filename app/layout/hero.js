@@ -38,7 +38,7 @@ export default function Hero() {
 
         <p className="text-lg md:text-xl text-[#d6d3d1]/80 max-w-2xl mx-auto leading-relaxed animate-fade-in-up delay-200">
           Architecting, scaling, and modernizing high-growth platforms. <br className="hidden md:block" />
-          Specialized in Ruby on Rails, Distributed Systems, and Performance Optimization.
+          Specialized in Ruby on Rails, Payments, Distributed Systems, and AI-Assisted Engineering.
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4 animate-fade-in-up delay-300">

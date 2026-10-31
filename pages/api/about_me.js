@@ -1,9 +1,9 @@
 const aboutMe = [
-    { paragraph: "As a Senior Ruby on Rails Developer, I have extensive experience in software development and a deep understanding of the Ruby on Rails framework. I am passionate about creating high-quality software following the best practices." },
-    { paragraph: "Throughout my career, I have consistently worked in different projects, utilizing agile methodologies to manage projects efficiently. I am a creative problem solver and able to think outside of the box to come up with innovative solutions to complex problems." },
-    { paragraph: "I am highly skilled in working with HTML, CSS, and JavaScript, and have a deep understanding of various databases, including MySQL and PostgreSQL. I am always seeking out the latest trends and technologies in software development, and am constantly looking for new ways to improve my skills and stay ahead of the curve." },
-    { paragraph: "As a developer, I am highly collaborative and thrive in a team environment. I like to do pair programming and mentoring other members of the team. I work effectively with stakeholders communicating technical concepts to non-technical stakeholders." },
-    { paragraph: "Above all, I am passionate about writting code that makes a difference and am committed to using my skills and experience to make a positive impact on the projects I work on." },
+    { paragraph: "I am a Senior Software Engineer with 13+ years of experience building and modernizing backend systems, most of them with Ruby on Rails. Today I work on payments and subscriptions at Scribd, where correctness and reliability matter more than speed." },
+    { paragraph: "I have led teams and platforms across fintech, edtech, e-commerce, and messaging. My focus is event-driven architecture, performance, and upgrading legacy codebases without downtime." },
+    { paragraph: "I build AI-assisted engineering workflows: agent skills, MCP servers, and an LLM wiki that turn incident work into searchable knowledge. One of them helped cut a production Sentry backlog by 48%." },
+    { paragraph: "I am highly collaborative. I like pair programming, mentoring other engineers, and explaining technical trade-offs to non-technical stakeholders." },
+    { paragraph: "Above all, I care about writing code that makes a difference and about leaving systems easier to run than I found them." },
 ]
 
 export default aboutMe;

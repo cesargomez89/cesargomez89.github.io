@@ -9,8 +9,8 @@ export const metadata = {
     default: 'Cesar Gomez | Senior Ruby on Rails Engineer',
     template: '%s | Cesar Gomez'
   },
-  description: 'Senior Ruby on Rails Engineer with 12+ years of experience architecting, scaling, and modernizing backend systems. Specialized in Ruby on Rails, React, and high-performance backend architecture.',
-  keywords: ['Ruby on Rails', 'Full Stack Developer', 'Software Architect', 'React', 'Backend Engineer', 'Cesar Gomez'],
+  description: 'Senior Ruby on Rails Engineer with 13+ years of experience architecting, scaling, and modernizing backend systems. Specialized in Ruby on Rails, React, and high-performance backend architecture.',
+  keywords: ['Ruby on Rails', 'Full Stack Developer', 'Software Architect', 'React', 'Backend Engineer', 'Payments', 'AI Engineering', 'MCP', 'Cesar Gomez'],
   authors: [{ name: 'Cesar Gomez' }],
   creator: 'Cesar Gomez',
   openGraph: {
@@ -18,7 +18,7 @@ export const metadata = {
     locale: 'en_US',
     url: 'https://cesargomez89.github.io',
     title: 'Cesar Gomez | Senior Ruby on Rails Engineer',
-    description: 'Senior Ruby on Rails Engineer with 12+ years of experience architecting, scaling, and modernizing backend systems.',
+    description: 'Senior Ruby on Rails Engineer with 13+ years of experience architecting, scaling, and modernizing backend systems.',
     siteName: 'Cesar Gomez Portfolio',
     images: [
       {
@@ -32,7 +32,7 @@ export const metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Cesar Gomez | Senior Ruby on Rails Engineer',
-    description: 'Senior Ruby on Rails Engineer with 12+ years of experience architecting, scaling, and modernizing backend systems.',
+    description: 'Senior Ruby on Rails Engineer with 13+ years of experience architecting, scaling, and modernizing backend systems.',
     creator: '@cesargomez89', // Assuming handle based on repo name
     images: ['/profile.jpeg'],
   },

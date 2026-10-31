@@ -1,18 +1,38 @@
 export default function Experience() {
   const experiences = [
     {
+      role: "Senior Software Engineer",
+      company: "Scribd",
+      period: "2026 – Present",
+      description: "Digital Reading · Subscriptions · Payments",
+      achievements: [
+        "Cut payments Sentry backlog 48% (202 to 105 issues) and event volume 42% (250k to 144k) through an AI-assisted weekly triage and 74 closed tickets.",
+        "Eliminated 229k Stripe webhook errors for 10.8k users and fixed checkout 500s for 2,537 by persisting each subscription's Stripe account and handling detached payment methods.",
+        "Closed a payments log-leak audit across 60+ files, redacting gateway credentials, tokens, and PII, and wrote a rotation runbook covering all 10 payment vendors.",
+        "Retired legacy payment code by deleting 6,000+ lines (Bango, Braintree Forward API, Fortumo, fraud scoring) and queued 7 unused tables (7M+ rows) for production drop.",
+        "Migrated 13k retired-carrier subscribers into standard dunning and cancellation using a dry-run-first admin command with dedupe and currency-mismatch rollback.",
+        "Moved payments alerting to Terraform: adopted 121 Datadog monitors through a batch-import script and repaired or deleted 9 dead monitors.",
+        "Stabilized Google Play Billing by closing 13 tickets and adding missed-renewal reconciliation, stuck-order tooling, and a v2 payload state resolver.",
+        "Automated weekly Sentry triage with Claude Code skills that classify issues, group root causes, and draft Jira tickets for approval, shared with the payments team.",
+        "Built an LLM wiki and a 21-tool MCP server that enforces its schema, capturing 85 incident investigations, 49 plans, and 33 post-deploy verifications.",
+        "Authored a Nix devenv and agent guidance for the monolith: AGENTS.md, 8 routed guides covering 17 code patterns, and a linter for the docs."
+      ]
+    },
+    {
       role: "Technical Lead",
       company: "SchoolStatus",
-      period: "2023 – Present",
+      period: "2023 – 2026",
       description: "EdTech · K-12 Communications",
       achievements: [
-        "Led the design and evolution of a multi-channel communication platform (SMS, voice) built with Kafka, Rails, and distributed services.",
-        "Scaled SMS delivery throughput from 1,200/min to 20,000/min by implementing a Kafka-backed messaging pipeline.",
-        "Upgraded a critical legacy Rails system and integrated it into the new Kafka architecture.",
-        "Reduced manual onboarding from days to hours by automating A2P 10DLC and campaign registration flows.",
-        "Built a data ingestion pipeline using Nest.js to sync district staff data.",
-        "Created a production-like Docker environment simulating distributed services for better debugging.",
-        "Increased legacy codebase test coverage from 0% to 75%."
+        "Architected a distributed event-driven messaging platform serving 1M+ district users by integrating Ruby on Rails, Apache Kafka, and resilient background services.",
+        "Scaled SMS delivery throughput from 1,200/min to 20,000/min (16x boost) by implementing a Kafka pipeline with Karafka and optimized batch dispatch.",
+        "Modernized a critical legacy Rails monolith to Rails 7 with zero downtime, eliminating message bottlenecks by integrating Kafka event consumers.",
+        "Cut telecom onboarding latency by 90% (from days to hours) by automating A2P 10DLC registration and Twilio/Bandwidth profile provisioning via Rails.",
+        "Engineered an automated data ingestion pipeline syncing 500k+ district staff records daily across internal products using Nest.js and SFTP/CSV integrations.",
+        "Mentored a squad of 6 engineers across sprint cycles, establishing RFC design reviews and weekly 1:1 technical coaching.",
+        "Accelerated engineer onboarding and debugging by 50% by building a production-like Docker Compose environment simulating distributed services and Kafka brokers.",
+        "Elevated test coverage from 0% to 75% on legacy code and maintained 90%+ on new services through automated CI gates and pre-commit hooks.",
+        "Automated release workflows across 6 repositories using Conventional Commits, cutting weekly release overhead from 3 hours to zero manual intervention."
       ]
     },
     {
@@ -21,9 +41,9 @@ export default function Experience() {
       period: "2022 – 2023",
       description: "Nonprofit · Donations · Payments",
       achievements: [
-        "Developed a cross-device donation widget using vanilla JavaScript and Web Components.",
-        "Integrated Stripe and PayPal with country- and currency-aware routing.",
-        "Improved backend stability by strengthening test coverage with Cuprite-based E2E testing."
+        "Engineered a high-conversion, accessible donation widget using vanilla JavaScript and Web Components, reducing asset bundle size by 40% across mobile devices.",
+        "Optimized international payment processing by integrating Stripe and PayPal smart routing, reducing transaction failure rates by 15% across 30+ currencies.",
+        "Reduced CI suite execution time by 35% and eliminated intermittent test flakes by replacing Selenium with Cuprite for headless Chrome testing."
       ]
     },
     {
@@ -32,33 +52,36 @@ export default function Experience() {
       period: "2021 – 2022",
       description: "E-commerce · Marketplace",
       achievements: [
-        "Implemented ElasticSearch across high-traffic search and order flows, reducing DB load.",
-        "Designed and shipped the company’s first Rails Engine, establishing clean domain boundaries.",
-        "Built a robust ETL pipeline for third-party order synchronization.",
-        "Migrated frontend from Webpacker to Importmaps.",
-        "Developed real-time user experiences using Hotwire and ActionCable."
+        "Reduced database read load by 60% and slashed p95 query latency to under 50ms by architecting Elasticsearch clusters for product search and catalog.",
+        "Established modular domain boundaries by architecting the company's first isolated Rails Engine, decoupling checkout logic and speeding up deploy cycles by 25%.",
+        "Eliminated 99% of order synchronization errors by building a resilient ETL ingestion pipeline handling high-volume external marketplace orders via Sidekiq.",
+        "Cut frontend asset build times by 70% in CI pipelines by executing migration from Webpacker to modern Rails Importmaps.",
+        "Accelerated GitLab CI feedback loops from 22 minutes to 8 minutes through test deduplication, database indexing, and parallel job orchestration.",
+        "Eliminated price race conditions for 50k+ daily concurrent shoppers by implementing real-time inventory broadcasts via ActionCable and Hotwire Turbo Streams."
       ]
     },
     {
       role: "Senior Ruby on Rails Engineer",
       company: "Michelada.io",
       period: "2019 – 2021",
-      description: "Agile Consultancy",
+      description: "Software Consultancy",
       achievements: [
-        "Delivered features and modernization across multiple client projects (Curacubby, Kueski).",
-        "Improved legacy systems through refactoring, updated testing, and Rails upgrades.",
-        "Strengthened CI reliability and standardized engineering practices."
+        "Curacubby: Raised test suite coverage from 60% to 86% across billing systems, reducing production regression incidents by 40%.",
+        "Curacubby: Led migration of core application from Rails 4 to Rails 6, resolving security vulnerabilities and improving response times by 20%.",
+        "Curacubby: Halved CI pipeline runtimes by configuring parallel test execution, static analysis with RuboCop, and modular Rails Engines.",
+        "Kueski: Engineered a low-latency fraud-scoring microservice processing 10k+ daily loan applications with sub-100ms response times.",
+        "Kueski: Integrated risk evaluation APIs with core lending systems using strict OpenAPI contracts, cutting contract validation errors to zero."
       ]
     },
     {
       role: "Ruby on Rails Engineer",
       company: "Tangosource",
-      period: "2013 – 2019",
-      description: "Consultancy",
+      period: "2013 – 2018",
+      description: "Software Consultancy",
       achievements: [
-        "Promoted from Junior to Senior Developer while leading multiple long-term client projects (Prepaid2Cash, Orbridge).",
-        "Modernized legacy systems, improved architecture, and established engineering standards.",
-        "Migrated infrastructure to AWS and implemented monitoring strategies."
+        "Promoted from Junior to Senior Engineer within 3 years, leading 4 client backend implementations across fintech and logistics domains.",
+        "Architected Prepaid2Cash transaction backend and integrated Sift Science fraud detection, reducing fraudulent transactions by 30% while processing millions in card volume.",
+        "Migrated legacy infrastructure from Rackspace to AWS and upgraded Rails 3 to Rails 4 for Orbridge, achieving 99.9% uptime and automated backups."
       ]
     }
   ];

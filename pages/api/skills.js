@@ -1,38 +1,102 @@
 const skills = [
   {
-    category: 'DevOps',
-    skills: [
-      "AWS",
-      "Heroku",
-      "Docker",
-      "Jenkins",
-      "Gitlab CI/CD",
-    ]
-  },
-  {
     category: 'Backend',
     skills: [
       "Ruby",
-      "Rails",
+      "Ruby on Rails",
+      "REST APIs",
+      "Kafka",
+      "Sidekiq",
+      "Nest.js",
+      "Redis",
+      "Microservices",
+      "SQS",
       "Sinatra",
+    ]
+  },
+  {
+    category: 'Payments',
+    skills: [
+      "Stripe",
+      "Braintree",
+      "Adyen",
+      "Google Play Billing",
+    ]
+  },
+  {
+    category: 'Databases',
+    skills: [
       "PostgreSQL",
       "MySQL",
-      "Redis",
+      "Elasticsearch",
       "DynamoDB",
-      "ElasticSearch",
+    ]
+  },
+  {
+    category: 'Architecture',
+    skills: [
+      "Event-Driven Architecture",
+      "Domain-Driven Design",
+      "Layered Architecture",
+      "Rails Engines",
+      "Packwerk",
+    ]
+  },
+  {
+    category: 'AI Engineering',
+    skills: [
+      "Claude Code",
+      "opencode",
+      "Antigravity",
+      "MCP servers",
+      "Agent skills",
+      "AGENTS.md",
+      "LLM wiki",
+    ]
+  },
+  {
+    category: 'DevOps',
+    skills: [
+      "AWS",
+      "Docker",
+      "Terraform",
+      "GitLab CI",
+      "GitHub Actions",
+      "Heroku",
+      "NGINX",
+    ]
+  },
+  {
+    category: 'Testing',
+    skills: [
+      "RSpec",
+      "TDD / BDD",
+      "Capybara",
+      "Cuprite",
+      "RuboCop",
+      "Brakeman",
+      "Minitest",
     ]
   },
   {
     category: 'Frontend',
     skills: [
-      "HTML",
-      "CSS",
       "JavaScript",
       "React",
-      "Stimulus",
-      "Angular",
-      "Bootstrap",
-      "TailwindCSS",
+      "Hotwire",
+      "HTML5",
+      "CSS3",
+      "Tailwind CSS",
+    ]
+  },
+  {
+    category: 'Tools',
+    skills: [
+      "Git",
+      "Datadog",
+      "Sentry",
+      "Databricks (SQL)",
+      "Jira",
     ]
   },
   {
