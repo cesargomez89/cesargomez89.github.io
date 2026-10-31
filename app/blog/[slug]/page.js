@@ -88,9 +88,9 @@ export default async function BlogPost({ params }) {
                         )}
                         <div className="space-y-6">
                             <div className="flex items-center gap-4 text-[#e7ad52] font-medium">
-                                <span>{new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })}</span>
+                                <span>{new Date(post.date).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric', timeZone: 'UTC' })}</span>
                                 <span className="w-1 h-1 rounded-full bg-[#3d3835]" />
-                                <span>Architecture</span>
+                                <span>{post.category || 'Architecture'}</span>
                             </div>
                             <h1 className="text-4xl md:text-6xl font-bold text-white leading-tight">
                                 {post.title}
@@ -98,7 +98,7 @@ export default async function BlogPost({ params }) {
                         </div>
                     </header>
 
-                    <div className="prose prose-invert prose-red max-w-none prose-headings:text-white prose-p:text-[#d6d3d1]/80 prose-p:leading-relaxed prose-a:text-[#e32c22] prose-code:text-[#e7ad52] prose-img:rounded-2xl prose-pre:bg-transparent prose-pre:p-0">
+                    <div className="prose prose-invert prose-red max-w-none prose-headings:text-white prose-p:text-[#d6d3d1]/80 prose-p:leading-relaxed prose-a:text-[#e32c22] prose-code:text-[#e7ad52] prose-code:before:content-none prose-code:after:content-none prose-img:rounded-2xl prose-pre:bg-transparent prose-pre:p-0">
                         <ReactMarkdown
                             components={{
                                 code({ node, inline, className, children, ...props }) {

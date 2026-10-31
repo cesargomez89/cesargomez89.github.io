@@ -12,7 +12,7 @@ export default function Blog() {
                         </span>
                     </h2>
                     <p className="text-[#d6d3d1]/70 text-lg max-w-2xl mx-auto">
-                        Deep dives into software architecture, patterns, and my daily learnings.
+                        Deep dives into software architecture, patterns, AI engineering, and my daily learnings.
                     </p>
                 </div>
 
@@ -45,10 +45,10 @@ export default function Blog() {
                             <div className="p-6">
                                 <div className="flex flex-wrap gap-2 mb-4">
                                     <span className="text-xs font-mono text-[#e7ad52] bg-[#e7ad52]/10 px-2 py-1 rounded">
-                                        Architecture
+                                        {post.category || 'Architecture'}
                                     </span>
                                     <span className="text-xs font-mono text-slate-500 bg-slate-500/10 px-2 py-1 rounded">
-                                        {new Date(post.date).toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}
+                                        {new Date(post.date).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' })}
                                     </span>
                                 </div>
 
